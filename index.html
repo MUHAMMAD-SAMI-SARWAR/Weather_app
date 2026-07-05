@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href=".style.css">
+    <link href="./src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic" rel="stylesheet" />
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="min-h-screen pt-[35px] md:px-[150px] px-[20px] bg-gradient-to-br from-[#c8e2f1] via-[#caf0f8] to-[#ade8f4] pb-2.5">
+        <div class="flex md:flex-row flex-col md:justify-between justify-center w-full items-center">
+            <div class="flex flex-row justify-center gap-1.5">
+                <div class="md:h-[42px] md:w-[42px] h-[40px] w-[40px] rounded-full flex justify-center items-center bg-gradient-to-br from-cyan-400 via-sky-500 to-indigo-600 animate-bounce">
+                    <img src="satellite.svg" class="block md:h-6 md:w-6 brightness-0 invert"> 
+                </div>
+                <h1 class="md:text-3xl text-2xl font-extrabold">Weather<span class="bg-gradient-to-r from-cyan-400 via-sky-500 to-indigo-600 text-transparent bg-clip-text animate-wave">Zen</span></h1>
+            </div>
+            <button id="apiKeyBtn" class="flex justify-center items-center gap-1 w-[120px]  p-1 rounded-[16px] bg-cyan-500 backdrop-blur-2xl border border-blue-200/30 shadow-xl text-white mt-1 hover:-translate-y-1.5 hover:bg-cyan-300 hover:text-gray-300 transition ease-in hover:cursor-pointer border-none outline-none">
+                <img src="settings-svgrepo-com.svg" class="h-[16px] w-[16px] brightness-0 invert">
+                <span class="font-normal text-white">API Key</span>
+            </button>
+        </div>
+        <section id="search-section" class="flex flex-wrap md:flex-nowrap justify-center items-center gap-2.5 rounded-[20px] bg-gradient-to-br from-[#90e0ef] to-[#00b4d8] via-[#29cfed] w-full md:h-[80px] h-auto p-[10px] mt-2.5">
+            <div class="w-full md:w-[80%] h-[40px] bg-cyan-100 rounded-2xl p-[10px] md:mt-0 mt-2">
+                <input type="text" placeholder="Search city...e.g.,Lahore,London,Tokyo" class="w-full outline-0 text-sm sm:text-base md:text-lg">
+            </div>
+            <button class="w-[90px] h-[40px] rounded-3xl bg-blue-600 text-white font-bold text-[12px] hover:bg-sky-800 transition cursor-pointer border-none outline-none">
+                <span class="flex justify-center gap-0.5 items-center"><i class="fa-solid fa-magnifying-glass"></i>Search</span>
+            </button>
+            <button class="w-[40px] h-[40px] rounded-3xl bg-blue-600 text-white font-bold text-[12px] hover:bg-sky-800 transition cursor-pointer border-none outline-none">°C</button>
+        </section>
+        <section id="weatherDisplay" class="w-full bg-gradient-to-br from-[#90e0ef] to-[#00b4d8] via-[#29cfed] md:mt-[40px] mt-[30px] p-[20px] md:p-[40px] sm:p-[30px] min-h-[200px] sm:min-h-[250px] md:min-h-[300px] rounded-[20px] transition duration-150 ease-in-out">
+            <div class="flex justify-center items-center flex-col">
+                <h2 class="font-bold md:text-3xl text-[20px] text-white">Welcome to WeatherZen</h2>
+                <p class="font-normal md:text-[19px] text-[12px] text-center">Search for a city to get the latest weather updates.</p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

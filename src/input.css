@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@keyframes waveGradient {
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 0% 50%;
+    }
+}
+
+
+.animate-wave{
+    background-size: 200% 200%;
+    animation:  waveGradient 4s ease infinite;
+}
