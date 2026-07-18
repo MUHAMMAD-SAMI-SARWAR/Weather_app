@@ -61,7 +61,7 @@ function getApiKey(){
 }
 
 
-setApikey("e631c23404f66885976797772db77a1f")
+setApikey("Paste Your Api key here")
 
 console.log(getApiKey());
 
